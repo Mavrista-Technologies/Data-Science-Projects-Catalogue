@@ -1,0 +1,20 @@
+{
+  "project": "E-Commerce Business Intelligence Platform",
+  "tier": "Major Projects",
+  "track": "E-Commerce BI",
+  "task": "reg",
+  "model": "Random Forest Regressor",
+  "rows": 520,
+  "features": [
+    "items_in_cart",
+    "avg_item_price",
+    "discount_pct",
+    "ad_cac_inr",
+    "return_prob_pct",
+    "customer_rating"
+  ],
+  "r2": 0.8388,
+  "mae": 87.39,
+  "primary_metric": "R\u00b2 0.8388",
+  "secondary_metric": "MAE 87.39"
+}

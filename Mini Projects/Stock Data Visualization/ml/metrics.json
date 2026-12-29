@@ -1,0 +1,19 @@
+{
+  "project": "Stock Data Visualization",
+  "tier": "Mini Projects",
+  "track": "FinTech",
+  "task": "reg",
+  "model": "Ridge Regression",
+  "rows": 320,
+  "features": [
+    "open_price",
+    "ma_7",
+    "ma_21",
+    "volume_k",
+    "rsi_14"
+  ],
+  "r2": 0.9998,
+  "mae": 9.59,
+  "primary_metric": "R\u00b2 0.9998",
+  "secondary_metric": "MAE 9.59"
+}

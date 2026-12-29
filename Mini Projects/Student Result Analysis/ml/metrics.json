@@ -1,0 +1,19 @@
+{
+  "project": "Student Result Analysis",
+  "tier": "Mini Projects",
+  "track": "EdTech",
+  "task": "reg",
+  "model": "Ridge Regression",
+  "rows": 320,
+  "features": [
+    "study_hours",
+    "attendance_pct",
+    "internal_marks",
+    "assignments_done",
+    "prev_gpa"
+  ],
+  "r2": 0.9637,
+  "mae": 2.83,
+  "primary_metric": "R\u00b2 0.9637",
+  "secondary_metric": "MAE 2.83"
+}

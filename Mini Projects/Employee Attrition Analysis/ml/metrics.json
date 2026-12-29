@@ -1,0 +1,20 @@
+{
+  "project": "Employee Attrition Analysis",
+  "tier": "Mini Projects",
+  "track": "HR Analytics",
+  "task": "clf",
+  "model": "Logistic Regression",
+  "rows": 360,
+  "features": [
+    "tenure_yrs",
+    "monthly_salary_k",
+    "satisfaction",
+    "overtime_hrs",
+    "distance_km"
+  ],
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "primary_metric": "Acc 100.00%",
+  "secondary_metric": "AUC 1.000"
+}

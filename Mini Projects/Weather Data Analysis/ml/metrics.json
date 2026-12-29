@@ -1,0 +1,19 @@
+{
+  "project": "Weather Data Analysis",
+  "tier": "Mini Projects",
+  "track": "Climate",
+  "task": "reg",
+  "model": "Linear Regression",
+  "rows": 365,
+  "features": [
+    "humidity_pct",
+    "pressure_hpa",
+    "wind_kmph",
+    "cloud_cover",
+    "month_idx"
+  ],
+  "r2": 0.9778,
+  "mae": 1.19,
+  "primary_metric": "R\u00b2 0.9778",
+  "secondary_metric": "MAE 1.19"
+}

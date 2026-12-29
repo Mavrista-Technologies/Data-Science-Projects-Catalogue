@@ -1,0 +1,19 @@
+{
+  "project": "Retail Store Analysis",
+  "tier": "Mini Projects",
+  "track": "Retail",
+  "task": "reg",
+  "model": "Ridge Regression",
+  "rows": 340,
+  "features": [
+    "footfall",
+    "avg_basket_inr",
+    "promo_active",
+    "staff_count",
+    "is_weekend"
+  ],
+  "r2": 0.9559,
+  "mae": 34.53,
+  "primary_metric": "R\u00b2 0.9559",
+  "secondary_metric": "MAE 34.53"
+}

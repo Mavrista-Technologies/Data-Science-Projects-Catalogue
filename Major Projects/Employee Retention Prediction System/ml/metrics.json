@@ -1,0 +1,21 @@
+{
+  "project": "Employee Retention Prediction System",
+  "tier": "Major Projects",
+  "track": "HR Tech AI",
+  "task": "clf",
+  "model": "Random Forest Classifier",
+  "rows": 500,
+  "features": [
+    "tenure_yrs",
+    "monthly_salary_k",
+    "satisfaction",
+    "overtime_hrs",
+    "promo_gap_yrs",
+    "distance_km"
+  ],
+  "accuracy": 0.88,
+  "f1": 0.8776,
+  "roc_auc": 0.9536,
+  "primary_metric": "Acc 88.00%",
+  "secondary_metric": "AUC 0.954"
+}

@@ -1,0 +1,23 @@
+{
+  "project": "Customer Segmentation",
+  "tier": "Mini Projects",
+  "track": "Marketing",
+  "task": "cluster",
+  "model": "K-Means Clustering (k=4)",
+  "rows": 300,
+  "features": [
+    "age",
+    "annual_income_k",
+    "spending_score",
+    "orders_per_yr"
+  ],
+  "silhouette": 0.2155,
+  "clusters": {
+    "Cluster 0": 73,
+    "Cluster 1": 66,
+    "Cluster 2": 79,
+    "Cluster 3": 82
+  },
+  "primary_metric": "Silhouette 0.215",
+  "secondary_metric": "4 Personas"
+}

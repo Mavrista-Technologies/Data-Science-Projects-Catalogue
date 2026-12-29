@@ -1,0 +1,21 @@
+{
+  "project": "Academic Performance Prediction Dashboard",
+  "tier": "Major Projects",
+  "track": "EdTech",
+  "task": "clf",
+  "model": "Random Forest Classifier",
+  "rows": 480,
+  "features": [
+    "study_hours",
+    "attendance_pct",
+    "internal_marks",
+    "lms_logins",
+    "assignments_done",
+    "prev_gpa"
+  ],
+  "accuracy": 0.8438,
+  "f1": 0.8387,
+  "roc_auc": 0.965,
+  "primary_metric": "Acc 84.38%",
+  "secondary_metric": "AUC 0.965"
+}

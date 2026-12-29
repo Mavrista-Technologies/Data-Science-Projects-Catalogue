@@ -1,0 +1,19 @@
+{
+  "project": "Sales Data Analysis",
+  "tier": "Mini Projects",
+  "track": "Retail & Sales",
+  "task": "reg",
+  "model": "Ridge Regression",
+  "rows": 360,
+  "features": [
+    "units_sold",
+    "unit_price",
+    "discount_pct",
+    "ad_spend",
+    "month_idx"
+  ],
+  "r2": 0.967,
+  "mae": 148.27,
+  "primary_metric": "R\u00b2 0.9670",
+  "secondary_metric": "MAE 148.27"
+}

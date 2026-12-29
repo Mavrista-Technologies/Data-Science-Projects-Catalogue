@@ -1,0 +1,24 @@
+{
+  "project": "AI-Based Customer Behaviour Analytics",
+  "tier": "Major Projects",
+  "track": "Marketing AI",
+  "task": "cluster",
+  "model": "K-Means Persona Clustering (k=4)",
+  "rows": 460,
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary_k",
+    "session_min",
+    "support_tickets"
+  ],
+  "silhouette": 0.1578,
+  "clusters": {
+    "Cluster 0": 117,
+    "Cluster 1": 137,
+    "Cluster 2": 101,
+    "Cluster 3": 105
+  },
+  "primary_metric": "Silhouette 0.158",
+  "secondary_metric": "4 Personas"
+}

@@ -1,0 +1,19 @@
+{
+  "project": "E-Commerce Sales Dashboard",
+  "tier": "Mini Projects",
+  "track": "E-Commerce",
+  "task": "reg",
+  "model": "Ridge Regression",
+  "rows": 350,
+  "features": [
+    "items_in_cart",
+    "avg_item_price",
+    "discount_pct",
+    "customer_rating",
+    "shipping_days"
+  ],
+  "r2": 0.954,
+  "mae": 46.07,
+  "primary_metric": "R\u00b2 0.9540",
+  "secondary_metric": "MAE 46.07"
+}

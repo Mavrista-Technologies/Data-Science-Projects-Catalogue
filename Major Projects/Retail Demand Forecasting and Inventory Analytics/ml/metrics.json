@@ -1,0 +1,20 @@
+{
+  "project": "Retail Demand Forecasting and Inventory Analytics",
+  "tier": "Major Projects",
+  "track": "Supply Chain AI",
+  "task": "reg",
+  "model": "Gradient Boosting Regressor",
+  "rows": 520,
+  "features": [
+    "footfall",
+    "unit_price",
+    "promo_lift",
+    "seasonality_idx",
+    "lead_time_days",
+    "is_weekend"
+  ],
+  "r2": 0.9442,
+  "mae": 17.79,
+  "primary_metric": "R\u00b2 0.9442",
+  "secondary_metric": "MAE 17.79"
+}

@@ -1,0 +1,20 @@
+{
+  "project": "Intelligent Sales Forecasting and Business Analytics",
+  "tier": "Major Projects",
+  "track": "Retail & Sales",
+  "task": "reg",
+  "model": "Gradient Boosting Regressor",
+  "rows": 500,
+  "features": [
+    "units_sold",
+    "unit_price",
+    "discount_pct",
+    "ad_spend",
+    "seasonality_idx",
+    "rep_experience"
+  ],
+  "r2": 0.9397,
+  "mae": 384.96,
+  "primary_metric": "R\u00b2 0.9397",
+  "secondary_metric": "MAE 384.96"
+}

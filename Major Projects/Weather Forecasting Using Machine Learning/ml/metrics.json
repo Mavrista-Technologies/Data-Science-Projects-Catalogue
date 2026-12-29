@@ -1,0 +1,20 @@
+{
+  "project": "Weather Forecasting Using Machine Learning",
+  "tier": "Major Projects",
+  "track": "Climate AI",
+  "task": "reg",
+  "model": "Gradient Boosting Regressor",
+  "rows": 520,
+  "features": [
+    "curr_temp_c",
+    "humidity_pct",
+    "pressure_hpa",
+    "wind_kmph",
+    "cloud_cover",
+    "rainfall_mm"
+  ],
+  "r2": 0.9189,
+  "mae": 2.16,
+  "primary_metric": "R\u00b2 0.9189",
+  "secondary_metric": "MAE 2.16"
+}
